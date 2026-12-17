@@ -21,4 +21,4 @@ My personal portfolio site, hand-coded with HTML, CSS and JavaScript. No framewo
 ## Contact
 
 - Email: kelvinwa06@outlook.com
-- LinkedIn: [kelvin-wahinya](https://www.linkedin.com/in/kelvin-wahinya-25a0a2457)
+<!-- - LinkedIn: [kelvin-wahinya](https://www.linkedin.com/in/kelvin-wahinya-25a0a2457) -->
