@@ -18,6 +18,11 @@ My personal portfolio site, hand-coded with HTML, CSS and JavaScript. No framewo
 - [Recipe Tracker](https://github.com/vonik-lab/recipe-tracker): [live demo](https://vonik-lab.github.io/recipe-tracker/)
 - [Drum Machine](https://github.com/vonik-lab/drum-machine): [live demo](https://vonik-lab.github.io/drum-machine/)
 
+## Certifications
+
+- [Responsive Web Design (HTML & CSS) – freeCodeCamp](https://www.freecodecamp.org/certification/fccb740c7e5-b6c7-4d90-9899-562d341a64c8/responsive-web-design)
+- JavaScript Algorithms & Data Structures – freeCodeCamp (in progress)
+
 ## Contact
 
 - Email: kelvinwa06@outlook.com

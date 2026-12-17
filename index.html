@@ -182,6 +182,11 @@
     .t-item.pending::before { background: var(--bg); border: 2px solid var(--accent); }
     .t-item h3 { font-size: 1.15rem; }
     .t-item small { color: var(--muted); }
+    .cert-link {
+      display: inline-block; margin-top: .6rem; font-size: .9rem; font-weight: 500;
+      color: var(--accent); text-decoration: none;
+    }
+    .cert-link:hover { text-decoration: underline; }
     .badge { font-size: .7rem; padding: .15rem .55rem; border-radius: 99px; margin-left: .5rem; vertical-align: middle; }
     .badge.done { background: rgba(61,220,132,.15); color: #3ddc84; }
     .badge.wip { background: var(--glow); color: var(--accent); }
@@ -328,7 +333,8 @@
     <div class="timeline">
       <div class="t-item reveal">
         <h3>Responsive Web Design <span class="badge done mono">Earned</span></h3>
-        <small>freeCodeCamp · HTML &amp; CSS</small>
+        <small>freeCodeCamp · HTML &amp; CSS</small><br>
+        <a class="cert-link" href="https://www.freecodecamp.org/certification/fccb740c7e5-b6c7-4d90-9899-562d341a64c8/responsive-web-design" target="_blank" rel="noopener">View certificate ↗</a>
       </div>
       <div class="t-item pending reveal">
         <h3>JavaScript Algorithms &amp; Data Structures <span class="badge wip mono">In progress</span></h3>
